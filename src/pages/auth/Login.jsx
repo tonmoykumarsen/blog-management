@@ -18,7 +18,7 @@ export default function Login() {
 
   return (
     <div className="max-w-md mx-auto mt-24 p-8 bg-white rounded-xl shadow">
-      <h2 className="text-2xl font-bold mb-4">Admin Login</h2>
+      <h2 className="text-2xl font-bold text-purple-600 mb-4">Admin Login</h2>
       <form onSubmit={handleSubmit} className="space-y-4">
         <input value={email} onChange={e=>setEmail(e.target.value)} placeholder="Email" className="w-full px-4 py-2 border rounded" />
         <input value={password} onChange={e=>setPassword(e.target.value)} placeholder="Password" type="password" className="w-full px-4 py-2 border rounded" />

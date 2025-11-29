@@ -11,8 +11,8 @@ export default function AdminLayout() {
               <BookOpen />
             </div>
             <div>
-              <div className="font-bold text-lg">Insightful Admin</div>
-              <div className="text-sm text-gray-500">Content dashboard</div>
+              <div className="font-bold text-purple-600 text-lg">Insightful Admin</div>
+              <div className="text-sm text-gray-500">All Content</div>
             </div>
           </div>
 
